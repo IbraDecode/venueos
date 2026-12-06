@@ -15,10 +15,16 @@ Repositori ini memuat rancangan awal. Belum ada wawancara pelanggan, pilot, sert
 
 ## Struktur
 
-- `docs/product/`: arah produk dan redline UI
-- `docs/research/`: metodologi riset dan status bukti
-- `docs/architecture/`: keputusan teknis awal
+- `docs/company/`: strategi dan model operasi
+- `docs/research/`: riset kompetitor, prospek, metode discovery
+- `docs/product/`: PRD, arah produk, dan redline UI
+- `docs/architecture/`: keputusan dan rancangan teknis
+- `docs/business/`, `docs/go-to-market/`: model bisnis dan penjualan
+- `docs/security/`: threat model awal
+- `docs/roadmap.md`, `docs/execution-backlog.md`: tahap dan pekerjaan
 - `.opencode/skills/`: alur kerja khusus VenueOS untuk OpenCode
+- `.opencode/agents/`: peran riset/review hanya-baca
+- `.opencode/commands/`: perintah status proyek
 - `opencode.jsonc`: MCP project-local
 
 ## OpenCode

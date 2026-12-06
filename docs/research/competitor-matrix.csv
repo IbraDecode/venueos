@@ -1,0 +1,21 @@
+company,category,public_ticketing,public_access_or_checkin,offline_claim,onsite_commerce,public_pricing,pricing_region,evidence_url,unknowns
+LOKET,Indonesia ticketing,yes,LOKET X check-in,QR display offline only established,not established,3.5 percent minimum IDR 500000,Indonesia,https://www.loket.com/pricing,Offline multi-scanner validation and API
+Ticket2U,Regional ticketing and access,yes,yes,Vendor says offline scan,RFID and wallet marketed,quote/terms,Indonesia,https://www.ticket2u.id/fee,Multi-edge conflict policy and deployment
+GOERS,Indonesia event ticketing,yes,not fully verified,not established,not established,third-party comparison says 5 percent or IDR 3000 minimum,Indonesia,https://goers.id/,Confirm fee/API/access directly
+Ticket Fairy,Ticketing and festival,yes,Entry Fairy,verify per configuration,partner integrations,10 percent stated on vendor country page,Indonesia,https://www.ticketfairy.com/compare/ticketing/indonesia,Exact commercial terms and local hardware
+Weezevent,Integrated event platform,yes,WeezAccess,offline mode marketed,WeezPay,2.5 percent plus GBP 0.99 on UK page,UK,https://weezevent.com/en-gb/weezaccess/features-prices,Indonesia pricing and authority topology
+Intellitix,Festival onsite,integrates ticketing,RFID access,not established,cashless POS,quote,not public,https://www.intellitix.com/,Offline semantics and API detail
+WRSTBND,Festival onsite platform,integrations,access/credentials,verify configuration,POS,quote,not public,https://wrstbnd.com/,Indonesia support and exact consistency model
+Billfold,Festival cashless,integrates,not core,not established,cashless POS,quote,not public,https://www.billfold.tech/,Ticketing and offline transaction reconciliation
+MyTicket Asia,Regional ticketing,yes,access/turnstile marketed,not established,not established,quote,not public,https://myticket.asia/,API and deployment detail
+Bean Events,Registration/onsite,yes,check-in,not established,not established,quote,not public,https://events.whitebean.asia/,Offline and API
+Ticketmaster,Enterprise ticketing,yes,door tools,not established,partner ecosystem,custom,global,https://business.ticketmaster.com/,Contract-specific integration access
+Tixr,Promoter ticketing,yes,Tixr Door,offline scanning marketed,commerce features,custom,global,https://creators.tixr.com/,Cross-device offline semantics
+Eventbrite,Ticketing marketplace,yes,mobile check-in,not established,not central,regional fees,region-specific,https://www.eventbrite.com/organizer/pricing/,Local price and enterprise APIs
+Fienta,Event ticketing,yes,check-in,not established,not central,regional commission,region-specific,https://fienta.com/p/pricing,Offline multi-gate behavior
+Ticket Tailor,Self-service ticketing,yes,check-in app,not established,not central,flat per-ticket regional price,region-specific,https://www.tickettailor.com/pricing,Enterprise onsite capability
+TicketSpice,Ticketing/box office,yes,check-in,not established,not central,per-ticket regional price,region-specific,https://www.ticketspice.com/pricing,Offline and local fit
+Tixly,Venue/performing arts ticketing,yes,not established,not established,not established,contract/volume,global,https://tixly.com/product/pricing,Concert promoter and edge fit
+Front Gate Tickets,Festival ticketing,yes,access,partner-dependent,partner-dependent,custom,global,https://www.frontgatetickets.com/,Offline authority and local support
+DICE,Music ticketing/distribution,yes,not established,not established,not central,contract,global,https://dice.fm/,Hardware and enterprise API scope
+accesso ShoWare,Live venue ticketing,yes,access/venue product family,not established,POS product family,quote,global,https://accesso.com/capabilities/products/showare,Offline local authority and Indonesia deployment
